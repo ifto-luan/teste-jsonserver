@@ -1,0 +1,7 @@
+{
+
+  "elements": ["Hidrogênio","Lítio", "Sódio", "Potássio", "Rubídio", "Césio", "Frâncio"],
+  "symbols": ["H", "Li", "Na", "K", "Rb", "Cs", "Fr"],
+  "atomicNumbers": [1, 3, 11, 19, 37, 55, 87]
+
+}
